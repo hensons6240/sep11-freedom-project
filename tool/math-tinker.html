@@ -10,45 +10,52 @@
     // }
     // var expression = prompt("Type an expression you believe to be equal to one!")
     // document.write(equal_one(math.evaluate(expression)))
-    function random(num1,num2,add,sub,mul){
-      var new_num = math.chain(num1)
-        .add(add)
-        .subtract(sub)
-        .multiply(mul)
-      if (new_num > num2){
-        return "cool"
-      }
-      else if (new_num < num2){
-        return "not cool"
-      }
-      else{
-        return "meh"
-      }
-    }
-    document.write(random(10,10,10,10,10))
-  document.write(math.sqrt(-4));
-  if(math.sqrt(-4) > 2){
-    document.write("yes")
-  }else if(math.sqrt(-4) < 2){
-    document.write("no")
-  }else{
-    document.write("maybe")
-  }
+//     function random(num1,num2,add,sub,mul){
+//       var new_num = math.chain(num1)
+//         .add(add)
+//         .subtract(sub)
+//         .multiply(mul)
+//       if (new_num > num2){
+//         return "cool"
+//       }
+//       else if (new_num < num2){
+//         return "not cool"
+//       }
+//       else{
+//         return "meh"
+//       }
+//     }
+//     document.write(random(10,10,10,10,10))
+//   document.write(math.sqrt(-4));
+//   if(math.sqrt(-4) > 2){
+//     document.write("yes")
+//   }else if(math.sqrt(-4) < 2){
+//     document.write("no")
+//   }else{
+//     document.write("maybe")
+//   }
   
-var parsed = ('a*b')
-document.write(parsed)
-const scope = {
-    a: 3,
-    b: 4
+// var parsed = ('a*b')
+// document.write(parsed)
+// const scope = {
+//     a: 3,
+//     b: 4
+// }
+// // var scope2 = {
+// //             a: 5,
+// //             b: 10
+// //         }
+// // var scope_test = math.evaluate('a+b',scope2)
+// // document.write(scope_test)
+// var scope_test2 = math.evaluate('c = 5 + 15', scope)
+// document.write(scope.c)
+
+let scope = { // Empty for now
 }
-// var scope2 = {
-//             a: 5,
-//             b: 10
-//         }
-// var scope_test = math.evaluate('a+b',scope2)
-// document.write(scope_test)
-var scope_test2 = math.evaluate('c = 5 + 15', scope)
-document.write(scope.c)
+scope.color = function(color){ // made function called 'color'
+    return 'color:' + color}
+var a = math.evaluate('color("blue")', scope) // Argument is given within math.eval and scope is added to use the function color.
+document.write(a) // prints 'color: blue'
   </script>
 </body>
 </html>

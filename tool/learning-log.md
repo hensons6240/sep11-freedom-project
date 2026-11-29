@@ -80,8 +80,17 @@
 var scope_test2 = math.evaluate('c = 10 + 30',scope) 
 console.log(scope.c) // 40
 ```
-
-    * After
+    * I also learned that the 'c' needs to be infront or else the scope doesn't work. I tried to write a nomral equation where the 'c' was at the end but it never outputted.
+* One of the more interesting things I learned about scope was how you can use it as a function. This was definetly one of the more confusing topics but shown below is an example.
+``` js
+let scope = { // Empty for now
+}
+scope.color = function(color){//function stored in scope
+    return 'color:' + color}
+var a = math.evaluate('color("blue")', scope) // assigned 'a' our argument
+document.write(a) // prints 'color: blue'
+```
+* The function was stored inside the scope meaning we could place arguments in it.
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
