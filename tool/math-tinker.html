@@ -50,12 +50,20 @@
 // var scope_test2 = math.evaluate('c = 5 + 15', scope)
 // document.write(scope.c)
 
-let scope = { // Empty for now
-}
-scope.color = function(color){ // made function called 'color'
-    return 'color:' + color}
-var a = math.evaluate('color("blue")', scope) // Argument is given within math.eval and scope is added to use the function color.
-document.write(a) // prints 'color: blue'
+// let scope = { // Empty for now
+// }
+// scope.color = function(color){ // made function called 'color'
+//     return 'color:' + color}
+// var a = math.evaluate('color("blue")', scope) // Argument is given within math.eval and scope is added to use the function color.
+// document.write(a) // prints 'color: blue'
+
+// var unit = math.unit(45,'cm')  
+// document.write(unit)
+// var num = math.unit('10 cm') //10 cm
+// document.write(num)
+var unit = math.unit('1000 cm') /// 1000 cm
+var unit2 = unit.to('m')
+document.write(unit2)
   </script>
 </body>
 </html>

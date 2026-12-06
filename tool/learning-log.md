@@ -91,6 +91,25 @@ var a = math.evaluate('color("blue")', scope) // assigned 'a' our argument
 document.write(a) // prints 'color: blue'
 ```
 * The function was stored inside the scope meaning we could place arguments in it.
+## Week 6
+This week, I decided to learn how to apply units to the math. I see this useful to maybe challenge the user and test their understanding of more than just normal math.
+I used this link [here](https://mathjs.org/docs/datatypes/units.html) to learn about using units in math js.
+Using `math.unit(num, units)` , were able to give a number with units. Ex:
+``` js
+var num = math.unit(45, 'cm') //45 cm
+```
+Another way to write units is without using the ',' and placing everything in quotations. Ex:
+``` js
+var num = math.unit('10 cm') //10 cm
+```
+Very similair but still different in certian aspects. <br>
+You can also convert units by using the following syntax: `var.to('unit')`
+Ex. 
+``` js
+var unit = math.unit('1000 cm') /// 1000 cm
+var unit2 = unit.to('m') /// 10 m
+```
+if you add `toNumber` instead of `to`, it will only return the number not the new unit alongside it.
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
