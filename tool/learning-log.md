@@ -110,6 +110,18 @@ var unit = math.unit('1000 cm') /// 1000 cm
 var unit2 = unit.to('m') /// 10 m
 ```
 if you add `toNumber` instead of `to`, it will only return the number not the new unit alongside it.
+## Week 7
+Another very important part of math as a whole is fractions. Math Js uses `math.fraction('value')` as a way to represent functions. Using `math.config()`, something else thats pretty cool, we can also make it so everytime we use `math.evaluate()` it will normalize to a fraction.
+``` js
+math.config({
+  number: 'Fraction'
+})
+math.evaluate('.5 + .25') // 3/4
+```
+When using math.config, I actually ran into a problem where I had to use AI to figure out what to do. When I tried to console.log evaluation, it actually return in a weird way using n-suffix. Shown below:
+![alt text](image-1.png)
+
+I learned that the the 'd' stands for denominator, 'n' for numerator and 's' for sign (+/-). In this case it would stand for '+3/4'. If I want to see the proper '3/4' I need to turn it into a string but if I acutally use it in any equation, js will treat it as 3/4.
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc

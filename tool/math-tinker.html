@@ -61,9 +61,14 @@
 // document.write(unit)
 // var num = math.unit('10 cm') //10 cm
 // document.write(num)
-var unit = math.unit('1000 cm') /// 1000 cm
-var unit2 = unit.to('m')
-document.write(unit2)
+// var unit = math.unit('1000 cm') /// 1000 cm
+// var unit2 = unit.to('m')
+// document.write(unit2)
+math.config({
+  number: 'Fraction'
+})
+var num = math.fraction('3/4')
+console.log(num)
   </script>
 </body>
 </html>
